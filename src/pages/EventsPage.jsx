@@ -74,13 +74,13 @@ export default function EventsPage() {
 
   return (
     <div style={{ minHeight: '100vh' }}>
-      <header style={{ borderBottom: '1px solid var(--border)', background: 'var(--white)', position: 'sticky', top: 0, zIndex: 10 }}>
+      <header style={{ borderBottom: '1px solid var(--accent)', background: 'var(--accent)', position: 'sticky', top: 0, zIndex: 10 }}>
         <div className="container" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '16px 20px' }}>
           <div>
-            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 22, fontWeight: 400, color: 'var(--ink)' }}>Alumni Events</h1>
+            <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 22, fontWeight: 400, color: '#ffffff' }}>Yale Club of Hong Kong Events</h1>
           </div>
           <Link to="/post">
-            <button style={{ padding: '8px 16px', background: 'var(--accent)', color: '#fff', border: 'none', borderRadius: 'var(--radius)', fontSize: 14, fontWeight: 500, display: 'flex', alignItems: 'center', gap: 6 }}>
+            <button style={{ padding: '8px 16px', background: '#ffffff', color: 'var(--accent)', border: 'none', borderRadius: 'var(--radius)', fontSize: 14, fontWeight: 500, display: 'flex', alignItems: 'center', gap: 6 }}>
               + Post event
             </button>
           </Link>

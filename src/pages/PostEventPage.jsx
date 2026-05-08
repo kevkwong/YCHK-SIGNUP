@@ -47,10 +47,10 @@ export default function PostEventPage() {
 
   return (
     <div style={{ minHeight: '100vh' }}>
-      <header style={{ borderBottom: '1px solid var(--border)', background: 'var(--white)', position: 'sticky', top: 0, zIndex: 10 }}>
+      <header style={{ borderBottom: '1px solid var(--accent)', background: 'var(--accent)', position: 'sticky', top: 0, zIndex: 10 }}>
         <div className="container" style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '14px 20px' }}>
-          <Link to="/" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-light)', fontSize: 20 }}>←</Link>
-          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 20, fontWeight: 400 }}>Post a new event</h1>
+          <Link to="/" style={{ display: 'flex', alignItems: 'center', color: '#ffffff', fontSize: 20 }}>←</Link>
+          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 20, fontWeight: 400, color: '#ffffff' }}>Post a new event</h1>
         </div>
       </header>
 

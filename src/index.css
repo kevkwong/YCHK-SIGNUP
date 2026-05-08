@@ -3,15 +3,16 @@
 :root {
   --font-display: 'DM Serif Display', Georgia, serif;
   --font-body: 'DM Sans', system-ui, sans-serif;
-  --cream: #FAF8F3;
-  --ink: #1A1814;
-  --ink-light: #6B6860;
-  --ink-lighter: #A8A59E;
-  --border: #E5E2DA;
-  --border-dark: #C8C4BB;
+  --cream: #F4F6FA;
+  --ink: #0D1B2A;
+  --ink-light: #4A5568;
+  --ink-lighter: #94A3B8;
+  --border: #D6DCE8;
+  --border-dark: #B0BBCE;
   --white: #FFFFFF;
-  --accent: #2D5016;
-  --accent-light: #EAF0E3;
+  --accent: #00356B;
+  --accent-mid: #286DC0;
+  --accent-light: #E8EEF7;
   --danger: #A32D2D;
   --danger-light: #FCEBEB;
   --warning: #7A4F00;
@@ -44,8 +45,8 @@ input, textarea, select {
 }
 
 input:focus, textarea:focus, select:focus {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(45,80,22,0.08);
+  border-color: var(--accent-mid);
+  box-shadow: 0 0 0 3px rgba(40,109,192,0.12);
 }
 
 input::placeholder, textarea::placeholder { color: var(--ink-lighter); }

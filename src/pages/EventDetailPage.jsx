@@ -111,10 +111,10 @@ export default function EventDetailPage() {
 
   return (
     <div style={{ minHeight: '100vh' }}>
-      <header style={{ borderBottom: '1px solid var(--border)', background: 'var(--white)', position: 'sticky', top: 0, zIndex: 10 }}>
+      <header style={{ borderBottom: '1px solid var(--accent)', background: 'var(--accent)', position: 'sticky', top: 0, zIndex: 10 }}>
         <div className="container" style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '14px 20px' }}>
-          <Link to="/" style={{ display: 'flex', alignItems: 'center', color: 'var(--ink-light)', fontSize: 20 }}>←</Link>
-          <span style={{ fontSize: 13, color: 'var(--ink-light)' }}>All events</span>
+          <Link to="/" style={{ display: 'flex', alignItems: 'center', color: '#ffffff', fontSize: 20 }}>←</Link>
+          <span style={{ fontSize: 13, color: 'rgba(255,255,255,0.75)' }}>All events</span>
         </div>
       </header>
 
